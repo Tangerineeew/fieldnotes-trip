@@ -42,8 +42,8 @@ Notes are written in Fieldnotes, your private travel notebook, and brought into 
 
 <table>
 <tr>
-<td width="33%" valign="top"><p><b>🗂️ Trip folders</b><br>Create folders such as "Arrival" or "Day 1" for this trip, with sub-folders if you like. Drag notes into them or choose Move to… from a note's menu, and right-click a note or folder for what else you can do with it. These folders belong to the trip and do not affect anyone's own library; a folder can only be deleted once it is empty.</p></td>
-<td width="33%" valign="top"><p><b>✏️ New note for this trip</b><br>"New Note for This Trip" opens the Fieldnotes editor. When you save, the note is kept in your library and added to the trip; if you had a trip folder open, the note goes into that folder too.</p></td>
+<td width="33%" valign="top"><p><b>🗂️ Trip folders</b><br>Create folders such as "Arrival" or "Day 1" for this trip, with sub-folders if you like. Drag notes into them or choose Move to… from a note's menu, and right-click a note or folder for what else you can do with it, such as giving a folder an emoji or an image as its icon. These folders belong to the trip and do not affect anyone's own library; a folder can only be deleted once it is empty.</p></td>
+<td width="33%" valign="top"><p><b>✏️ New note for this trip</b><br>"New Note for This Trip" opens the Fieldnotes editor. When you save, the note is kept in your library and added to the trip; if you had a trip folder open, the note goes into that folder too.</p><p><b>📚 Add from your library</b><br>"Add from Library…" opens your Fieldnotes library, where you tick the notes you want, choose live reference or snapshot, and return to the trip with them in the folder you had open. Notes others shared with you privately are always added as snapshots.</p></td>
 <td width="33%" valign="top"><p><b>🗑️ Removing a note</b><br>Removing a note asks nothing, and its notice offers Undo. It goes to the trip's own Recently Deleted, at the foot of the note list, with its comments and folder. It waits there for 30 days, ready to be recovered by anyone who can edit the trip, or deleted permanently. The original of a live reference stays in the library either way.</p></td>
 </tr>
 </table>
@@ -63,7 +63,7 @@ Notes are written in Fieldnotes, your private travel notebook, and brought into 
 <tr>
 <td width="40%" valign="top"><img src="./docs/cards.png" alt="A snapshot showing a flight, a stay, two places and the next day from the trip as cards" width="100%"></td>
 <td width="60%" valign="top">
-<p><b>🗺️ Places, bookings, days and stays</b><br>While editing a snapshot, type <code>/</code> and choose "Trip item", or type <code>[[</code> and a name. In a sentence an item becomes a small tag; hover or tap it to see its card. On a line of its own it is the card: a place with its day and time, a flight or train with both ends, its clocks and the time in between, a dinner on its date, a stay with check-in, check-out and the nights, or a day with its stops in order and where you sleep. Items on lines right after one another share one box, like a list of the day's bookings or the places worth a detour; a blank line between them keeps them as separate cards. A click opens it in the trip's plan, and the map button opens Google Maps.</p>
+<p><b>🗺️ Places, bookings, days, stays and files</b><br>While editing a snapshot, type <code>/</code> and choose "Trip item", or type <code>[[</code> and a name. In a sentence an item becomes a small tag; hover or tap it to see its card. On a line of its own it is the card: a place with its day and time, a flight or train with both ends, its clocks and the time in between, a dinner on its date, a stay with check-in, check-out and the nights, a day with its stops in order and where you sleep, or one of the trip's files with its type and size. Items on lines right after one another share one box, like a list of the day's bookings or the places worth a detour; a blank line between them keeps them as separate cards. A click opens it in the trip's plan, or a file in the trip's Files, and the map button opens Google Maps.</p>
 <p><b>🔄 Always current</b><br>Cards read the trip's plan again each time the note opens, so a changed time or a place moved to another day shows at once. An item since deleted from the trip's plan keeps its name, marked as removed. Confirmation numbers, prices and travellers never appear on a card, and copying the note as Markdown leaves just the names.</p>
 </td>
 </tr>
@@ -110,6 +110,8 @@ Trip Fieldnotes asks for no permissions of its own. It shows and changes notes o
 1. Install and turn on [Fieldnotes](https://github.com/Tangerineeew/fieldnotes) first. Trip Fieldnotes needs it and will not run without it.
 2. As an administrator, open **Admin → Plugins** in TREK. Find **Trip Fieldnotes** under **Discover** and install it, or download its ZIP file from this repository's Releases page and install it with **Upload plugin**. Then turn it on; new plugins start switched off.
 3. Open any trip and choose the **Trip Fieldnotes** tab. Share notes from your Fieldnotes library with **Bring into a trip**, or start one here with **New note for this trip**.
+
+When you update to 0.3.6, approve and turn on Fieldnotes 0.3.6 first, and only then update Trip Fieldnotes; [Fieldnotes' setup notes](https://github.com/Tangerineeew/fieldnotes#setup) explain the approval.
 
 ## Good to know
 
